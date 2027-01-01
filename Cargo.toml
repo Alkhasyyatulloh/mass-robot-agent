@@ -1,0 +1,6 @@
+[package]
+name = "mass-robot-agent"
+version = "0.1.0"
+edition = "2021"
+description = "Cheap mass-produced robot agents: used devices, offline-first, token and energy budgets, honest cost estimates."
+license = "MIT"
