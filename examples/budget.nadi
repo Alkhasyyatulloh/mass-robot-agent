@@ -1,0 +1,12 @@
+// Nadi example: saver budget in Al's own language.
+fn within_budget(tokens: NonNegative, cap: Positive) -> Bool {
+    tokens <= cap
+}
+fn main() needs { io } {
+    let ok = within_budget(2000, 2000)
+    print("saver task allowed=${ok}")
+}
+test "budget" {
+    assert(within_budget(2000, 2000) == true)
+    assert(within_budget(2001, 2000) == false)
+}
